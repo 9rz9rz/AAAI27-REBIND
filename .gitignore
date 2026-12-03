@@ -1,0 +1,17 @@
+*.log
+*.pyc
+*.pth
+.ipynb_checkpoints
+*.zip
+__pycache__
+bert-base-uncased
+/log_*/
+
+weight
+data
+models_weight
+features
+run_log
+shell_scripts
+/job/
+/.vscode/
